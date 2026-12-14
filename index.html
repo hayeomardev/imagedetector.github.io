@@ -1,0 +1,37 @@
+<!--
+Image Subject Detection Application
+Omar Haye
+November 29, 2026
+Demo from PROG 102 Code
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Subject Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content">
+    <h1>Image Subject Detection</h1>
+
+    <div id="dropzone">Drop image here or click to browse</div>
+    <input type="file" id="imageInput" accept="image/*" style="display:none;">
+    <img id="preview" width="300" alt="Selected preview" style="display:none; margin-top:10px;">
+
+    <div id="result">Loading model...</div>
+
+    <button id="retryBtn" type="button" style="display:none;">Retry</button>
+  </div>
+
+  <footer class="footer">Made by omar</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
